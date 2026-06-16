@@ -2,28 +2,37 @@
 
 ## Amazon A+ Template
 
-## PC Module Size
+### PC Module Size
 
 ```text
-1464×600px
+1464 x 600 px
 ```
 
-## Mobile / App Module Size
+### Mobile / App Module Size
 
 ```text
-600×450px
+600 x 450 px
 ```
 
-## A+ Matrix
+### Language And Unit Rules
 
-A01 Brand Banner
-A02 Feature Introduction
-A03 Size Information
-A04 Structure Display
-A05 Detail Display
-A06 Use Scenario
-A07 Capacity Display
-A08 Brand Closing
+- Use English for Amazon / international A+.
+- Use inch / cm dual units for dimensions.
+
+## Required 10-Module A+ Matrix
+
+1. Product scene cover
+2. Multi-angle real product display
+3. Product information / size specification / size chart
+4. Three-view / dimension diagram
+5. Feature selling-point explanation
+6. Detail close-ups
+7. Use scenario image
+8. Accessories / package / setup display
+9. Multi-SKU / variant / collection display
+10. After-sale / use notes / buyer guidance
+
+If there is no installation requirement or no real variant set, adapt the module truthfully. Do not invent product facts.
 
 ## Single A+ Image Output Format
 
@@ -35,22 +44,29 @@ A+XX
 What this module explains
 
 [Goal]
-Build trust / explain function / show size / show scenario
+Build trust / explain function / show size / show scenario / reduce misunderstanding
 
 [Product Master Used]
 Which real product image is used
 
 [Canvas Size]
-1464×600px or 600×450px
+1464 x 600 px or 600 x 450 px
 
 [Layout]
-Product area / text area / icons / background
+Product area:
+Text area:
+Icons:
+Background:
+Detail crop:
 
 [Copy]
 Headline:
 Subheadline:
 Bullets:
 Note:
+
+[White Background Handling]
+Cut out product / rebuild background / natural shadow / no pasted white rectangle
 
 [Structure Lock]
 What product structures must not change
@@ -63,4 +79,5 @@ No overclaims
 No fake features
 No fake accessories
 No misleading package contents
+No false variants
 ```

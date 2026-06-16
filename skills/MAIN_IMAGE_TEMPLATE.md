@@ -1,59 +1,77 @@
 # MAIN_IMAGE_TEMPLATE
 
-## 国内主图模板
+## Main / Secondary Image Template
 
-尺寸：
+### Required Canvas
 
 ```text
-1500×1500px
+1500 x 1500 px
 ```
 
-## 规划顺序
+### Language And Unit Rules
 
-1. 产品识别图
-2. 核心卖点图
-3. 容量展示图
-4. 结构展示图
-5. 材质工艺图
-6. 使用场景图
-7. 尺寸说明图
-8. 配件展示图
-9. 竞品对比图
-10. 购买理由图
+- Domestic version: Chinese copy, cm-based dimensions.
+- International / Amazon version: English copy, inch / cm dual dimensions.
 
-## 单张主图输出格式
+### Required 10-Image Sequence
+
+1. Pure white-background product hero image
+2. Multi-angle real product display
+3. Three-view / dimension diagram
+4. Feature selling-point diagram
+5. Detail close-ups
+6. Use scenario image
+7. Installation / usage steps / storage workflow
+8. Accessories / package contents display
+9. SKU / variant / capacity display
+10. After-sale / use notes / purchase confidence
+
+If a product has no installation step or no SKU variants, adapt those images truthfully. Do not invent features, colors, accessories, or variants.
+
+## Single Image Output Format
 
 ```text
-【图片编号】
-主图XX
+[Image ID]
+Main Image XX
 
-【主题】
-本张图解决什么购买问题
+[Theme]
+What buyer question this image solves
 
-【目标】
-提高点击 / 解释功能 / 证明容量 / 建立信任
+[Goal]
+Increase click-through / explain function / prove size / build trust / reduce misunderstanding
 
-【使用产品母版】
-使用哪一张真实白底图
+[Product Master Used]
+Which real product photo is used
 
-【画布尺寸】
-1500×1500px
+[Canvas Size]
+1500 x 1500 px
 
-【版式】
-产品位置、标题位置、卖点位置、图标位置
+[Language / Units]
+Domestic: Chinese + cm
+International: English + inch / cm
 
-【文案】
-主标题：
-副标题：
-卖点：
-备注：
+[Layout]
+Product position:
+Headline position:
+Benefit card position:
+Icon position:
+Background treatment:
 
-【结构锁定】
-本张图禁止改变的产品结构
+[Copy]
+Headline:
+Subheadline:
+Bullets:
+Note:
 
-【颜色锁定】
-参考哪张白底图颜色
+[White Background Handling]
+Cut out product / rebuild background / natural shadow / no pasted white rectangle
 
-【审核重点】
-结构 / 颜色 / 尺寸 / 文案 / 营销
+[Structure Lock]
+Product structures that must not change
+
+[Color Lock]
+Which real product image is used as color reference
+
+[Audit Focus]
+Structure / color / size / copy / compliance / conversion / package contents
 ```

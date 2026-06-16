@@ -1,59 +1,72 @@
 # DETAIL_PAGE_TEMPLATE
 
-## 国内详情页模板
+## Domestic Detail Page Template
 
-尺寸：
+### Required Canvas
 
 ```text
-750×900px
+750 x 900 px
 ```
 
-## 规划顺序
+### Language And Unit Rules
 
-A01 封面
-A02 多角度展示
-A03 参数说明
-A04 尺寸说明
-A05 功能说明
-A06 细节说明
-A07 场景展示
-A08 配件展示
-A09 SKU / 套餐说明
-A10 售后 / 品牌保障
+- Domestic detail page: Chinese copy, cm-based dimensions.
+- If adapted for international detail or A+ content, use English and inch / cm dual dimensions.
 
-## 单张详情页输出格式
+## Required 10-Image Detail Page Sequence
+
+1. Product scene cover
+2. Multi-angle real product display
+3. Product information / size specification / size chart
+4. Three-view / dimension diagram
+5. Feature selling-point explanation
+6. Detail close-ups
+7. Use scenario image
+8. Accessories / package / setup display
+9. Multi-SKU / variant / collection display
+10. After-sale / use notes / buyer guidance
+
+If a product has no installation step or no real SKU variants, adapt those images truthfully.
+
+## Single Detail Page Output Format
 
 ```text
-【图片编号】
-A+XX
+[Image ID]
+Detail XX
 
-【主题】
-本张图解决什么问题
+[Theme]
+What buyer question this image solves
 
-【目标】
-说明参数 / 展示细节 / 展示场景 / 促进转化
+[Goal]
+Explain parameters / show details / show scenario / improve conversion / reduce misunderstanding
 
-【使用产品母版】
-使用哪一张真实产品图
+[Product Master Used]
+Which real product image is used
 
-【画布尺寸】
-750×900px
+[Canvas Size]
+750 x 900 px
 
-【版式】
-上下结构 / 左右结构 / 局部放大 / 场景合成
+[Language / Units]
+Chinese + cm
 
-【文案】
-主标题：
-副标题：
-卖点：
-备注：
+[Layout]
+Top-bottom structure / left-right structure / close-up / scene composition
 
-【结构锁定】
-禁止改变的结构
+[Copy]
+Headline:
+Subheadline:
+Bullets:
+Note:
 
-【颜色锁定】
-参考真实白底图颜色
+[White Background Handling]
+Cut out product / rebuild background / natural shadow / no pasted white rectangle
 
-【审核重点】
-结构 / 颜色 / 尺寸 / 文案 / 转化
+[Structure Lock]
+Product structures that must not change
+
+[Color Lock]
+Use real product photo as color reference
+
+[Audit Focus]
+Structure / color / size / copy / conversion / package contents
 ```

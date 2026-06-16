@@ -1,8 +1,10 @@
-# E-Commerce Image Skills V3.0
+# E-Commerce Image Skills V3.1
 
-本目录用于给 Codex / GPT / Claude / 设计工作流调用，目标是让电商图制作流程标准化、可复用、可审核。
+This repository stores reusable ecommerce image-production skills for Codex / GPT / Claude workflows.
 
-## 文件结构
+The goal is to make product image planning, design, auditing, and delivery standardized, reusable, and easy to verify.
+
+## File Structure
 
 ```text
 skills/
@@ -12,25 +14,25 @@ skills/
 ├─ COLOR_CALIBRATION_RULE.md
 ├─ PRODUCT_MASTER_TEMPLATE.md
 ├─ MAIN_IMAGE_TEMPLATE.md
-├─ APLUS_TEMPLATE.md
 ├─ DETAIL_PAGE_TEMPLATE.md
+└─ APLUS_TEMPLATE.md
 ```
 
-## 使用方式
+## Usage
 
-做国内电商图时，优先调用：
+For domestic ecommerce images, call:
 
 ```text
 skills/CN_ECOMMERCE_IMAGE_SKILL_V3.md
 ```
 
-做 Amazon 北美图时，优先调用：
+For Amazon North America images, call:
 
 ```text
 skills/AMAZON_IMAGE_SKILL_V3.md
 ```
 
-所有项目必须同时遵守：
+All projects must also follow:
 
 ```text
 skills/PRODUCT_MASTER_TEMPLATE.md
@@ -38,10 +40,24 @@ skills/STRUCTURE_AUDIT_CHECKLIST.md
 skills/COLOR_CALIBRATION_RULE.md
 ```
 
-## 最高铁律
+## V3.1 Output Rules
 
-已有真实白底图时：
+- Domestic version: Chinese copy, cm-based dimensions.
+- International / Amazon version: English copy, inch / cm dual dimensions.
+- Main / secondary images: `1500 x 1500 px`.
+- Domestic detail page: `750 x 900 px`.
+- Amazon A+ desktop / PC: `1464 x 600 px`.
+- Amazon A+ mobile / app: `600 x 450 px`.
+- Main image set: 10 images.
+- Detail page / A+ structure: 10 images or modules.
 
-AI 负责设计版式，AI 不负责设计产品。
+## Highest Principle
 
-任何改变产品结构、颜色、比例、材质、功能、配件数量的行为，均视为制作失败。
+When real product photos exist:
+
+```text
+AI designs the layout.
+AI does not design the product.
+```
+
+White-background source images must be used as product material only. Do not paste the original white rectangle into the designed canvas. Cut out the product, rebuild the background, and keep structure, color, proportion, material, function, and accessory count truthful.
